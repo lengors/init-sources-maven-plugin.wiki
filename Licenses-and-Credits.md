@@ -1,5 +1,3 @@
-Here’s a tailored License and Credits page for the **Init Sources Maven Plugin** project:
-
 ## License
 
 This project is licensed under [The Unlicense](https://github.com/lengors/init-sources-maven-plugin/blob/main/LICENSE), placing it in the public domain. You are free to use, modify, and distribute this project without any restrictions.
