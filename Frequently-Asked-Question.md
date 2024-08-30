@@ -1,5 +1,3 @@
-Here’s a tailored FAQ page for the **Init Sources Maven Plugin** project:
-
 ### What is Init Sources Maven Plugin?
 
 The **Init Sources Maven Plugin** is a Maven plugin designed to help you manage and customize the compile and test source roots in your Maven-based Java projects. It allows for resetting and defining new source roots without affecting the default project configurations.
